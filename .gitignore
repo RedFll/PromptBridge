@@ -1,0 +1,33 @@
+# Local configuration and private registries
+/config.json
+/lora_registry.json
+/.launcher-state.json
+/.launcher-state.tmp
+.env
+.env.*
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+# Editors and IDEs
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+# Models, generated assets and logs
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+/output/
+/input/
+/models/
+/logs/
+*.log
+# Local archives
+*.7z
+*.zip

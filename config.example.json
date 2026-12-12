@@ -1,0 +1,23 @@
+{
+  "lm_url": "http://127.0.0.1:1234",
+  "comfy_url": "http://127.0.0.1:8188",
+  "lm_model": "your-lm-studio-model-id",
+  "lm_instance_id": "",
+  "checkpoint": "your-sdxl-checkpoint.safetensors",
+  "width": 1024,
+  "height": 1024,
+  "steps": 30,
+  "cfg": 7,
+  "sampler": "euler",
+  "scheduler": "karras",
+  "temperature": 0.3,
+  "max_tokens": 8192,
+  "reasoning_effort": null,
+  "unload_lm_model": true,
+  "free_comfy_memory": true,
+  "launch": {
+    "start_lm": false,
+    "comfy_command": [],
+    "comfy_cwd": ""
+  }
+}

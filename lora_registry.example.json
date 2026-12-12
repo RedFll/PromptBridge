@@ -1,0 +1,41 @@
+{
+  "characters": [
+    {
+      "name": "Example Character",
+      "aliases": [
+        "example character"
+      ],
+      "triggers": [
+        "example_character"
+      ],
+      "appearance": [
+        "brown hair",
+        "green eyes"
+      ],
+      "outfit": [
+        "blue jacket"
+      ],
+      "lora_file": "example-character.safetensors",
+      "strength": 0.9,
+      "base_model": "SDXL",
+      "source": ""
+    }
+  ],
+  "styles": [
+    {
+      "name": "Example Style",
+      "aliases": [
+        "example style"
+      ],
+      "triggers": [
+        "example_style"
+      ],
+      "appearance": [],
+      "outfit": [],
+      "lora_file": "example-style.safetensors",
+      "strength": 0.7,
+      "base_model": "SDXL",
+      "source": ""
+    }
+  ]
+}
