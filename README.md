@@ -1,4 +1,5 @@
 # PromptBridge
+It was made cause I got tired of slow working UI in both comfy and llm-std, I'm using 1 Lora for character and 1 for style, thus this repository and code dedicated to work with 1 Base model, 1 character Lora and 1 style Lora. If you're planning to use multiple styles, this is not for you.
 
 A lightweight Python CLI that connects a local language model in LM Studio to ComfyUI. Describe an image in English or Russian, review the generated positive and negative prompts, and queue multiple images using distinct random seeds.
 
